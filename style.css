@@ -1,0 +1,301 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main {
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+}
+
+.main video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    align-items: center;
+}
+
+.heading {
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.heading1 {
+    padding: 20px;
+    font-family: 'Pacifico', cursive;
+    font-size: 4rem;
+    color: white;
+    text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.7);
+    justify-content: space-around;
+}
+
+.heading2 {
+    padding: 20px;
+    width: 100%;
+    text-align: right;
+    font-family: 'Pacifico', cursive;
+    font-size: 4rem;
+    color: white;
+    text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.7);
+    justify-content: space-around;
+}
+
+.Header {
+    background-color: rgb(114, 81, 19);
+    height: 70px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: space-between;
+    /* pushes first and last items apart */
+    padding: 0 20px;
+    /* add spacing on left and right */
+}
+
+.Header img {
+    width: 70px;
+    height: 70px;
+    gap: 20px;
+}
+
+.Home,
+.Products,
+.About,
+.Jobs {
+    cursor: pointer;
+}
+
+.loginbut {
+    cursor: pointer;
+    margin-left: auto;
+    /* ensures it stays far right */
+    display: flex;
+    align-items: center;
+}
+
+.loginbut img {
+    width: 40px;
+    /* adjust size as needed */
+    height: 40px;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main {
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+}
+
+.main video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    align-items: center;
+}
+
+.heading {
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.heading1 {
+    padding: 20px;
+    font-family: 'Pacifico', cursive;
+    font-size: 4rem;
+    color: white;
+    text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.7);
+    justify-content: space-around;
+}
+
+.heading2 {
+    padding: 20px;
+    width: 100%;
+    text-align: right;
+    font-family: 'Pacifico', cursive;
+    font-size: 4rem;
+    color: white;
+    text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.7);
+    justify-content: space-around;
+}
+
+.Header {
+    background-color: white;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: space-between;
+    /* pushes first and last items apart */
+    padding: 0 20px;
+    /* add spacing on left and right */
+}
+
+.Header img {
+    width: 70px;
+    height: 70px;
+    gap: 20px;
+    cursor: pointer;
+}
+
+.Home,
+.Products,
+.About,
+.Jobs {
+    cursor: pointer;
+}
+
+.loginbut {
+    cursor: pointer;
+    margin-left: auto;
+    /* ensures it stays far right */
+    display: flex;
+    align-items: center;
+}
+
+
+/* Default login icon */
+
+.loginbut img {
+    width: 40px;
+    height: 40px;
+}
+
+
+/* transition: transform 0.3s ease-in-out;
+    /* smooth zoom */
+
+
+/* On hover: change image & zoom slightly */
+
+
+/*.loginbut img:hover {
+    content: url("log-hover.png") transform: scale(1.1);
+} */
+
+.products-container {
+    display: flex;
+    /* makes items go left → right */
+    gap: 20px;
+    /* space between products */
+    justify-content: center;
+}
+
+.product {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+    height: 250px;
+    width: 250px;
+    text-align: center;
+}
+
+.product img {
+    height: 150px;
+    width: 150px;
+}
+
+* {
+    color: aqua;
+}
+
+.product button {
+    cursor: pointer;
+}
+
+
+/* ===== Career Page Styles ===== */
+
+.career-banner {
+    background: url("career-banner.jpg") center/cover no-repeat;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.career-banner h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.career-banner p {
+    font-size: 1.2rem;
+}
+
+.career-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 10%;
+    gap: 40px;
+}
+
+.career-text {
+    flex: 1;
+}
+
+.career-text h2 {
+    margin-bottom: 10px;
+    color: #6a1b9a;
+}
+
+.career-text p {
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.career-text ul {
+    margin-bottom: 20px;
+    padding-left: 20px;
+}
+
+.career-text li {
+    margin-bottom: 8px;
+}
+
+.career-image {
+    flex: 1;
+}
+
+.career-image img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+
+/* # Here is cohocobuy */
+
+.productsummay,
+.buyoptions {
+    background-color: aquamarine;
+    height: 99px;
+    width: 99px;
+    display: flex;
+    justify-content: column;
+}

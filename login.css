@@ -1,0 +1,72 @@
+body {
+    display: flex;
+    justify-content: left;
+    /* centers horizontally */
+    align-items: center;
+    /* centers vertically */
+    height: 100vh;
+    /* full viewport height */
+    margin-left: 200px;
+    /* remove default spacing */
+}
+
+.form {
+    background-color: pink;
+    /* optional styling */
+    padding: 40px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+}
+
+video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    align-items: center;
+}
+#heADER_HAI_YE 
+
+.Header {
+    background-color: rgb(114, 81, 19);
+    height: 70px;
+    display: flexbox;
+    align-items: center;
+    gap: 10px;
+    justify-content: space-between;
+    /* pushes first and last items apart */
+    padding: 0 20px;
+    /* add spacing on left and right */
+}
+
+.Header img {
+    width: 70px;
+    height: 70px;
+    gap: 20px;
+}
+
+.Home,
+.Products,
+.About,
+.Jobs {
+    cursor: pointer;
+}
+
+.loginbut {
+    cursor: pointer;
+    margin-left: auto;
+    /* ensures it stays far right */
+    display: flex;
+    align-items: center;
+}
+
+.loginbut img {
+    width: 40px;
+    /* adjust size as needed */
+    height: 40px;
+}
+
+
